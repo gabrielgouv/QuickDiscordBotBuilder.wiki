@@ -1,7 +1,7 @@
-These steps will guide you how to register your Bot in Discord developer portal.
+These steps will guide you how to register your Bot in Discord Developer Portal.
 
 ### Step 1 - Login
-Login into your account in [Discord developer portal](https://discordapp.com/developers/applications/).
+Login into your account in [Discord Developer Portal](https://discordapp.com/developers/applications/).
 
 ### Step 2 - Create a new application
 In **Applications**, you'll see a page like this below. Click **Create an Application**.
