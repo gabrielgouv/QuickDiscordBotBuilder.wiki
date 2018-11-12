@@ -1,3 +1,5 @@
+![Getting Started Header](https://i.imgur.com/blbPysE.png)
+
 These instructions will guide you to create a new Bot for Discord. 
 
 ### Prerequisites
