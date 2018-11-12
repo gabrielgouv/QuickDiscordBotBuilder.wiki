@@ -19,7 +19,7 @@ import { DiscordBot } from "dqbb";
 const bot = new DiscordBot('BOT_TOKEN'); // Replace with your Bot token
 ```
 
-**Token:** To get your Bot token go to [Discord Developer Portal](https://discordapp.com/developers/applications/) and than [select your Bot Application -> Settings -> Bot](https://i.imgur.com/UO4JLzU.png)
+**Token:** To get your Bot token go to [Discord Developer Portal](https://discordapp.com/developers/applications/) and than [select your Bot Application -> Settings -> Bot](https://i.imgur.com/HDRgM6t.png)
 
 Now we can call start function from our Bot:
 ```typescript
