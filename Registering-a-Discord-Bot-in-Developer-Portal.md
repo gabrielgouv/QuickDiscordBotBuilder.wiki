@@ -20,7 +20,7 @@ In **Settings** menu (on the left of the page), click in **Bot** and then click 
 
 ### Step 5 - Done!
 Your Bot was created. Now you can add it to your server. :)
-You can change your Bot username and icon. You'll need the token to run your Bot.
+You can change your Bot username and icon. **You'll need the token to run your Bot**.
 
 ![alt](https://i.imgur.com/9sU2Gvz.png)
 
