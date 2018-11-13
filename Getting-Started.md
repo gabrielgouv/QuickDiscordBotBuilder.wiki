@@ -28,11 +28,12 @@ Now we can call start function from our Bot:
 bot.start();
 ```
 
-When we compile and run our code we will receive a message like this on the console. Thats's okay, that means our Bot is already online but no command was added.
+When we compile and run our code we will receive a message like this on the console:
 
 ```
 Started My First Bot with 0 command(s) loaded and 0 skipped.
 ```
+Thats's okay, that means our Bot is already online but no command was added. Now let's write our first command...
 
 ### Adding New Commands
 
