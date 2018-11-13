@@ -16,7 +16,7 @@ npm install qdbb
 
 Let's create our Bot in TypeScript, this is quite simple:
 ```typescript
-import { DiscordBot } from "dqbb";
+import { DiscordBot } from "qdbb";
 
 const bot = new DiscordBot('BOT_TOKEN'); // Replace with your Bot token
 ```
