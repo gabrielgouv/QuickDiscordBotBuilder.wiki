@@ -54,7 +54,7 @@ const sayMyName: Command = {
 **- Description:** The description is not required, but it can be useful if you create a help command.<br>
 **- onTriggered:** This is the function that will be called when the command is triggered. This function takes two arguments: BotAction (action) and an array of strings (args, arguments). An action can provide you a way to send a response to the user or get information about who activated the command. Arguments are all words that come after the trigger in the chat message.
 
-**Note:** This Bot uses the default message processor: *Standard Message Processor*. To learn about message processors [click here]().
+**Note:** This Bot uses the default message processor: *Standard Message Processor*. To learn about message processors [click here](https://github.com/gabrielgouv/QuickDiscordBotBuilder/wiki/Message-Processor).
 
 Next step is add the command in your Bot:
 
