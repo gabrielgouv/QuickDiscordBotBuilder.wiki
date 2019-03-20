@@ -3,12 +3,12 @@
 These instructions will guide you to create a new Bot for Discord. 
 
 ### Prerequisites
-- An environment configured for NodeJS.
+- An environment configured for Node.js. [Click here to install](https://nodejs.org/en/).
 - A Bot Application registered in Discord Developer Portal. [Click here](https://github.com/gabrielgouv/QuickDiscordBotBuilder/wiki/Registering-a-Discord-Bot-in-Developer-Portal) to learn how to register a Bot.
-- FFmpeg installed in your machine (Required only for playing audio)
+- FFmpeg installed in your machine (Required only for playing audio). [Click here to download](https://www.ffmpeg.org/download.html).
 
 ### Building Our First Bot
-Since your environment is already configured for NodeJS, let's first install the QDBB module:
+Since your environment is already configured for Node.js, let's first install the QDBB module:
 
 ```bash
 npm install qdbb
